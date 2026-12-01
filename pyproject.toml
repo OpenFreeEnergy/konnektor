@@ -32,14 +32,14 @@ classifiers = [
 ]
 dynamic = [ "version" ]
 dependencies = [
-  "gufe >=1,<2",
+  "gufe>=1,<2",
   "ipycytoscape",
   "matplotlib",
   "networkx",
   "numpy",
   "rdkit",
   "scikit-learn",
-  "scikit-mol >=0.5.5",  # https://github.com/EBjerrum/scikit-mol/pull/68
+  "scikit-mol>=0.5.5", # https://github.com/EBjerrum/scikit-mol/pull/68
   "tqdm",
 ]
 optional-dependencies.dev = [
